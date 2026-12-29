@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /checkout
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Disallow: /

@@ -1,0 +1,40 @@
+{
+  "brand": "Allbirds",
+  "url": "https://www.allbirds.com/",
+  "niche": "Sustainable DTC Footwear",
+  "source_tag": "Observed — Public SEC Filings (Allbirds S-1, 2022 & 2025 10-K, 2026 8-K)",
+  "hero_product": "Wool Runner & Tree Runner",
+  "hero_note": "Single-product sustainability story drove $100M+ scale; Tree later surpassed Wool as top material while over-assortment diluted focus.",
+  "annual_revenue_usd": 152500000,
+  "prior_annual_revenue_usd": 297800000,
+  "aov_usd": 124,
+  "gross_margin_pct": 43.5,
+  "prior_gross_margin_pct": 52.9,
+  "marketing_pct_of_revenue": 29.7,
+  "repeat_customer_share_pct": 53,
+  "nps_score": 80,
+  "free_shipping_threshold_usd": 75,
+  "upcoming_catalyst": "Post-2026 retail reset and Shopify DTC relaunch under new ownership (June 2026 Form 8-K)",
+  "competitors": [
+    {
+      "name": "On (On Running)",
+      "positioning": "Swiss performance-meets-lifestyle running & everyday sneakers",
+      "advantage": "CHF 3,014M 2025 net sales (+30% YoY), 12.5% marketing/sales, strong wholesale + ~30% global awareness."
+    },
+    {
+      "name": "Hoka",
+      "positioning": "Max-cushion performance running and recovery footwear",
+      "advantage": "Captured comfort-first everyday buyers with unmistakable silhouette and specialty running retail."
+    },
+    {
+      "name": "Nike",
+      "positioning": "Global athletic and lifestyle footwear leader",
+      "advantage": "Unmatched distribution, cultural collaborations, and multi-tier pricing."
+    },
+    {
+      "name": "Adidas",
+      "positioning": "Heritage sport and terrace lifestyle footwear",
+      "advantage": "Viral terrace silhouettes (Samba, Gazelle) winning casual everyday share."
+    }
+  ]
+}
