@@ -1,0 +1,36 @@
+{
+  "name": "soma.",
+  "brand_plain": "Soma",
+  "tagline": "Strategy, Observation, Motion, Art",
+  "etymology": "READ / STUDY",
+  "website": "https://www.soma.bz",
+  "website_display": "soma.bz",
+  "email": "hello@soma.bz",
+  "location": "Atlanta",
+  "study_label": "The Concept",
+  "digest_title": "The Soma Digest",
+  "digest_kicker": "Read · Study · Simplified — Doing It the Soma Way",
+  "offer_heading": "The Soma Treatment — Next Steps",
+  "tiers": [
+    {
+      "option": "Option A · Execute Internally",
+      "scope": "Use this 15-page study + JSON exports with your own team",
+      "best_for": "Brands with in-house dev, content, and email hands ready to ship."
+    },
+    {
+      "option": "Option B · The Rollout ($5,000)",
+      "scope": "3–4 week conversion, site/SEO/GEO fix, email flow & hero launch sprint (50% of The Concept credited within 30 days)",
+      "best_for": "Founders who want Soma to ship Phase 1–2 fixes and launch a sharper hero campaign fast."
+    },
+    {
+      "option": "Option C · The Moment ($10,000)",
+      "scope": "Full campaign creative direction, rollout strategy & IRL activation (with specialist production partners scoped in)",
+      "best_for": "Major seasonal drops, collabs, or brand resets needing unmistakable cultural cut-through."
+    },
+    {
+      "option": "The Partnership ($4,000/mo)",
+      "scope": "Ongoing monthly strategy, creative direction, CRO/SEO iteration & retention reporting",
+      "best_for": "Brands that want a dedicated creative & marketing strategist compounding results every month."
+    }
+  ]
+}
